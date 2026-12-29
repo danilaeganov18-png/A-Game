@@ -1,0 +1,6 @@
+{
+  "name": "Кружок против Кубиков",
+  "description": "Минималистичная 2D-стрелялка на чистом канвасе: ты — кружок, цель — кубики. Плавное управление, стрельба, перезарядка, рывок, очки и волны врагов.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
